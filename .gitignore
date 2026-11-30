@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+out.json
+out.md
+*.egg-info/
+dist/
+build/
